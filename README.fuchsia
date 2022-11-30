@@ -1,0 +1,7 @@
+Source: https://github.com/lz4/lz4
+License: BSD
+Version: 1.9.4
+
+Modifications:
+ - Added README.fuchsia
+ - Removed all directories other than 'lib', as they can contain GPLv2 code
